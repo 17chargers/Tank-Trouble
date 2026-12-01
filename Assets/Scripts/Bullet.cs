@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class Bullet : MonoBehaviour
 {
@@ -10,16 +11,36 @@ public class Bullet : MonoBehaviour
    [Header("Dynamic")]
    public Vector3 direction;
    public int bounceCount = 0;
+   public List<TankHealth> ignoredTanks = new List<TankHealth>();
+   public int hitMask;
 
    void Start() {
+
+    hitMask = Physics.DefaultRaycastLayers & ~(1 << LayerMask.NameToLayer("Pit"));
+
     direction = transform.forward;
+
+    foreach (Collider c in Physics.OverlapSphere(transform.position, radius)){
+        TankHealth t = c.GetComponentInParent<TankHealth>();
+        if(t != null && !ignoredTanks.Contains(t)) ignoredTanks.Add(t);
+    }
    }
 
    void FixedUpdate(){
+
+    foreach (Collider c in Physics.OverlapSphere(transform.position, radius)){
+        TankHealth t = c.GetComponentInParent<TankHealth>();
+        if (t != null && !ignoredTanks.Contains(t)){
+            t.Die();
+            Destroy(gameObject);
+            return;
+        }
+    }
+
     float distance = speed * Time.fixedDeltaTime;
     RaycastHit hit;
 
-    if (Physics.SphereCast(transform.position, radius, direction, out hit, distance)) {
+    if (Physics.SphereCast(transform.position, radius, direction, out hit, distance, hitMask)) {
 
         TankHealth tank = hit.collider.GetComponentInParent<TankHealth>();
         if (tank != null){

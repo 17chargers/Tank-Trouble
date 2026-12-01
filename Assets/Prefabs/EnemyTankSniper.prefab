@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7236293705564338829
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1190737366938276378, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 366281e0314ec334cb58bf78825ae480, type: 2}
+    - target: {fileID: 1190737367346135985, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_Name
+      value: EnemyTankSniper
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367346135986, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190737367930591316, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 366281e0314ec334cb58bf78825ae480, type: 2}
+    - target: {fileID: 1190737368614982353, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 366281e0314ec334cb58bf78825ae480, type: 2}
+    - target: {fileID: 1190737368758239044, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 366281e0314ec334cb58bf78825ae480, type: 2}
+    - target: {fileID: 1410544115034358267, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: fireAngle
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1410544115034358267, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: turnSpeed
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 1410544115034358267, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: bulletPrefab
+      value: 
+      objectReference: {fileID: 87321200646960916, guid: 479c0a5158772374ba6606de9169445c, type: 3}
+    - target: {fileID: 1410544115034358267, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}
+      propertyPath: fireCooldown
+      value: 3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fd449c942fb9f2147bc8db46483e4516, type: 3}

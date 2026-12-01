@@ -13,6 +13,7 @@ public class TankHealth : MonoBehaviour
         if (isDead) return;
         isDead = true;
         GameManager.S.TankDied(CompareTag("Player"));
+        SoundManager.S.Play(SoundManager.S.tankDestroyed);
         Destroy(gameObject);
     }
 }
