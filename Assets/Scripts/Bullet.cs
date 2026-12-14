@@ -75,6 +75,7 @@ public class Bullet : MonoBehaviour
         transform.rotation = Quaternion.LookRotation(direction);
         transform.position += direction * (distance - hit.distance);
         bounceCount++;
+        SoundManager.S.Play(SoundManager.S.ricochet, 0.7f);
     } else {
         transform.position += direction * distance;
     }

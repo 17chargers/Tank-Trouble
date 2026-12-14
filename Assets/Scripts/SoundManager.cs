@@ -11,7 +11,8 @@ public class SoundManager : MonoBehaviour
     public AudioClip tankDestroyed;
     public AudioClip winJingle;
     public AudioClip loseJingle;
-    public float masterVolume = 1f;
+    public AudioClip ricochet;
+    public float masterVolume = 0.2f;
     public float minInterval = 0.05f;
 
     [Header("Dynamic")]

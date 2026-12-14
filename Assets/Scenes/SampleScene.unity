@@ -157,7 +157,7 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 2
+    m_Type: 0
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -339,6 +339,7 @@ MonoBehaviour:
   - {fileID: 1034697145442841474, guid: 2f0e07124af4713468b76a6d3e2d85c3, type: 3}
   - {fileID: 1034697145442841474, guid: 12505f0316d829f4988d0c964a6db213, type: 3}
   - {fileID: 1034697145442841474, guid: bc7e90daf490bf346b7f31af7cf585cd, type: 3}
+  - {fileID: 1034697145442841474, guid: 8694cf9d2fbd8d34ea5dad1b87b3283b, type: 3}
   - {fileID: 1034697145442841474, guid: e0f87d1992f4cf24387192e9af27507a, type: 3}
   - {fileID: 1034697145442841474, guid: 826f742162ed96e49981fbf0d8b7c70b, type: 3}
   - {fileID: 1034697145442841474, guid: 585e772239a66e942903ca39e55ae180, type: 3}
@@ -381,6 +382,7 @@ MonoBehaviour:
   tankDestroyed: {fileID: 8300000, guid: 4c79bc1a870fbe546a1dac4496472dd8, type: 3}
   winJingle: {fileID: 8300000, guid: c93aeba7e00a8ed47b61d0f177493dfd, type: 3}
   loseJingle: {fileID: 8300000, guid: 2242b4d786f5a4e4c924466581896536, type: 3}
+  ricochet: {fileID: 8300000, guid: 01332ff97a4ffac45908a6b053643600, type: 3}
   masterVolume: 1
   minInterval: 0.05
   source: {fileID: 0}

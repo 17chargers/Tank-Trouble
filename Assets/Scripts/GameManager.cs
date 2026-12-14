@@ -52,7 +52,7 @@ public class GameManager : MonoBehaviour
          if (wasPlayer) {
             gameOver = true;
             won = false;
-            SoundManager.S.Play(SoundManager.S.loseJingle);
+            SoundManager.S.Play(SoundManager.S.loseJingle, 0.2f);
          } else {
             enemiesAlive--;
             if (enemiesAlive <= 0) {
@@ -72,19 +72,19 @@ public class GameManager : MonoBehaviour
     }
 
     void OnGUI() {
-        
         GUIStyle style = new GUIStyle(GUI.skin.label);
-        style.fontSize = 24;
-        GUI.Label(new Rect(15,10,300,40), "Level " + (levelIndex + 1 ), style);
         
-        if (levelIndex == 0) {
-            GUI.color = new Color(0f, 0f, 0f, 0.6f);
-            GUI.DrawTexture(new Rect(0, Screen.height - 36, Screen.width, 36), Texture2D.whiteTexture);
-            GUI.color = Color.white;
+        GUI.color = new Color(0f, 0f, 0f, 0.6f);
+        GUI.DrawTexture(new Rect(0,0,Screen.width, 40), Texture2D.whiteTexture);
+        GUI.DrawTexture(new Rect(0, Screen.height - 36, Screen.width, 36), Texture2D.whiteTexture);
+        GUI.color = Color.white;
 
-            style.fontSize = 18;
-            GUI.Label(new Rect(15, Screen.height - 33, Screen.width - 30, 30), "WASD: Move   Mouse: Aim   Click: Fire   Space: Drop Mine ", style);
-        }
+        style.fontSize = 24;
+        GUI.Label(new Rect(15, 5, 300, 34), "Level " + (levelIndex + 1), style);
+
+        style.fontSize = 18;
+        GUI.Label(new Rect(15, Screen.height - 33, Screen.width - 30, 30), "WASD: Move   Mouse: Aim   Click: Fire   Space: Drop Mine ", style);
+        
 
         if(!gameOver) return;
 
